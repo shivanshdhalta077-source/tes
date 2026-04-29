@@ -1,0 +1,12 @@
+ssh-keygen -t ed25519 -C "your_email@example.com"
+sudo cat /home/stuent/ .sshid_ed25519.pub
+git config –-global user.email “your e-mail address”
+git config –-global user.name “Student”
+git init
+git add pom.xml
+git add src
+git commit
+git remote add origin git@github.com:cmritsarada/exp6
+git config --global push.autoSetupRemote true
+git pull --rebase origin main
+git push origin main
